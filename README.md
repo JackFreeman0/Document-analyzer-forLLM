@@ -1,0 +1,1 @@
+C++/Qt text analysis workbench that loads documents, tokenizes and annotates text, computes word and phrase statistics, estimates readability, syllabizes words, applies lexicon-based part-of-speech tagging, and presents the results through a GUI.
